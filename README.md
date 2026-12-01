@@ -3,14 +3,17 @@
 
 ## This is my first programming project.
 
-##Author
+## Author
 Glen Le Messie
 
-##Technologies used
+## Technologies used
 -HTML
 -CSS
 -python
 
-##Features 
+## Features 
 -Simple user interface 
 -Easy to use
+
+[Contributing giudelines](CONTRIBUTING.md)
+[Pull request Template](PULL_REQUEST.md)
