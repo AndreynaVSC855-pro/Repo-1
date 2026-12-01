@@ -15,5 +15,5 @@ Glen Le Messie
 -Simple user interface 
 -Easy to use
 
-[Contributing giudelines](CONTRIBUTING.md)
-[Pull request Template](PULL_REQUEST.md)
+- [Contributing giudelines](CONTRIBUTING.md)
+- [Pull request Template](PULL_REQUEST.md)
